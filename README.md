@@ -132,22 +132,30 @@ I'm continuously expanding my technical knowledge through Cisco Networking Acade
 - SOC & Splunk Fundamentals
 - Industrial Cybersecurity Learning
 
+
 ## 🚀 Featured Projects
 
-Some of the projects I'm exploring and building:
+Some of the projects I've explored and built:
 
 | Project | Description |
 |---|---|
-| 🔮 Student Academic Performance Prediction | Academic performance analysis and prediction |
-| 🔐 SecureVault Pro | Security-focused application project |
-| 🎓 SchoolManagement | School management system |
-| 🌐 SmartConnect | Smart device and projector connectivity concept |
+| 🔮 [Student Academic Performance Prediction](https://github.com/mustafa-malik11) | Academic performance analysis and prediction. |
+| 🔐 [SecureVault Pro](https://github.com/mustafa-malik11) | Security-focused application project. |
+| 🎓 [SchoolManagement](https://github.com/mustafa-malik11) | School management system. |
+| 🌐 [SmartConnect](https://github.com/mustafa-malik11) | Smart device and projector connectivity concept. |
 
 <p align="center">
   <a href="https://github.com/mustafa-malik11?tab=repositories">
     <img src="https://img.shields.io/badge/Explore-My%20Repositories-181717?style=for-the-badge&logo=github" alt="Explore GitHub Repositories" />
   </a>
 </p>
+
+## 🚧 Projects in Development
+
+| Project | Description |
+|---|---|
+| 🛡️ **SmartNIDS Network Security Platform** | An intelligent network security platform focused on network monitoring, device intelligence, and AI-assisted intrusion detection. |
+
 
 
 <h2 align="center">📊 GitHub Statistics</h2>
