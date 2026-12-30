@@ -17,27 +17,15 @@
 
 I'm a **Bachelor of Science in Computer Science (BSCS)** student at **Sukkur IBA University, Kandhkot Campus**, passionate about Cybersecurity, Artificial Intelligence, and emerging technologies.
 
-My primary interests are exploring how AI can contribute to cybersecurity, understanding network security, and developing practical technical skills.
+My primary interests include exploring AI-powered cybersecurity, understanding network security, and developing practical technical skills.
 
 - 🎓 BS Computer Science Student at Sukkur IBA University.
 - 🏅 SEEF Scholarship Holder.
 - 🔐 Focused on Cybersecurity, Ethical Hacking & Network Security.
 - 🤖 Interested in AI-powered Cybersecurity and Generative AI.
 - 🌐 Interested in Web Development and Programming.
-- 🐍 Learning Python, Linux, Networking and Security Fundamentals.
-- 🚀 Continuously exploring technologies through practical projects and structured learning.
-
-## 🎯 My Core Interests
-
-| Domain | Areas of Interest |
-|---|---|
-| 🔐 Cybersecurity | Ethical Hacking, Network Security, Vulnerability Assessment |
-| 🤖 AI & Security | AI-powered Security, Generative AI, AI for Cybersecurity |
-| 🌐 Web Technologies | HTML, CSS, JavaScript |
-| 💻 Programming | Python, C++ |
-| 🌍 Networking | Networking Fundamentals, CCNA, Cisco Packet Tracer |
-| 🐧 Systems | Linux, Operating Systems |
-| 📊 Security Operations | SOC Fundamentals, SIEM & Splunk |
+- 🐍 Exploring Python, Linux, Networking and Security Fundamentals.
+- 🚀 Learning through practical projects, internships and professional training.
 
 ## 🛠️ Technical Skills & Tools
 
@@ -65,17 +53,57 @@ My primary interests are exploring how AI can contribute to cybersecurity, under
   <img src="https://skillicons.dev/icons?i=linux,vscode,git,github" alt="Linux, VS Code, Git and GitHub" />
 </p>
 
-### Networking & Cybersecurity Learning
+### Networking & Cybersecurity
 
 <p>
-  <img src="https://img.shields.io/badge/Cisco-CCNA-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco CCNA" />
+  <img src="https://img.shields.io/badge/Cisco-CCNA-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Networking" />
   <img src="https://img.shields.io/badge/Networking-Fundamentals-0D1117?style=for-the-badge&logo=cisco&logoColor=38BDF8" alt="Networking Fundamentals" />
   <img src="https://img.shields.io/badge/Cybersecurity-Learning-0D1117?style=for-the-badge&logo=kalilinux&logoColor=38BDF8" alt="Cybersecurity Learning" />
 </p>
 
+## 💼 Internship Experience
+
+### Software Development Intern
+
+**Almayas Private Limited, Sukkur**
+
+<text>📅 15 June – 29 July 2026 · 6 Weeks</text>
+
+**Supervisor:** Engr. Adnan Ahmed, Senior Software Engineer
+
+- Gained professional exposure to software development and technical operations.
+- Strengthened problem-solving abilities and adaptability.
+- Enhanced technical, operational and management skills.
+- Learned from a professional engineering environment.
+
+## 🏆 Completed Certifications
+
+### 🔐 Cybersecurity
+
+- Introduction to Cybersecurity Fundamentals — Coursera
+- Foundations of Cybersecurity — Google / Coursera
+- Play It Safe: Manage Security Risks — Google / Coursera
+
+### 🤖 Artificial Intelligence & Generative AI
+
+- ACT AI: Awareness, Competency & Tools Training for Artificial Intelligence
+- Artificial Intelligence Using Python — DigiSkills.pk
+- AI for App Building — Google / Coursera
+- AI for Data Analysis — Google / Coursera
+- AI for Content Creation — Google / Coursera
+- AI for Writing and Communicating — Google / Coursera
+- AI for Research and Insights — Google / Coursera
+- AI for Brainstorming and Planning — Google / Coursera
+- Design Prompts for Everyday Work Tasks — Google / Coursera
+- Start Writing Prompts like a Pro — Google / Coursera
+
+### ☁️ Cloud Computing
+
+- Cloud Computing — DigiSkills.pk
+
 ## 📚 Currently Learning | Cisco Networking Academy
 
-I'm continuously expanding my knowledge through Cisco Networking Academy courses and structured technical learning.
+I'm continuously expanding my technical knowledge through Cisco Networking Academy learning programmes.
 
 ### 🌐 Networking & Infrastructure
 
@@ -104,8 +132,6 @@ I'm continuously expanding my knowledge through Cisco Networking Academy courses
 - SOC & Splunk Fundamentals
 - Industrial Cybersecurity Learning
 
-*These are learning tracks and enrolled courses, not a claim that all courses have been completed.*
-
 ## 🚀 Featured Projects
 
 Some of the projects I'm exploring and building:
@@ -123,31 +149,21 @@ Some of the projects I'm exploring and building:
   </a>
 </p>
 
-## 📊 GitHub Statistics
+
+<h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mustafa-malik11&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mustafa-malik11&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats-bice-mu-60.vercel.app/api?username=mustafa-malik11&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats-bice-mu-60.vercel.app/api/top-langs/?username=mustafa-malik11&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
   <img width="70%" src="https://streak-stats.demolab.com?user=mustafa-malik11&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
-## 🐍 Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mustafa-malik11/mustafa-malik11/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-</p>
-
-## 🏆 Certifications & Achievements
-
-- 🏅 SEEF Scholarship Holder.
-- 🌐 Cisco Networking Academy Learning Journey.
-- 🔐 Cybersecurity and Ethical Hacking Learning.
-- 🤖 AI & Generative AI Learning.
-
-*Additional verified certificates and achievements will be added as they are completed.*
 
 ## 🤝 Connect With Me
 
@@ -175,5 +191,7 @@ Some of the projects I'm exploring and building:
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mustafa-malik11&style=for-the-badge&color=38BDF8&label=PROFILE+VISITORS" alt="Profile Visitors Counter" />
+  <a href="https://komarev.com/ghpvc/?username=mustafa-malik11">
+    <img src="https://komarev.com/ghpvc/?username=mustafa-malik11&style=for-the-badge&color=38BDF8&label=PROFILE+VISITORS" alt="Profile Visitors Counter" />
+  </a>
 </p>
