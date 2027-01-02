@@ -46,40 +46,55 @@ My primary interests include exploring AI-powered cybersecurity, understanding n
 - 🚀 Learning through practical projects, internships and professional training.
 
 ---
-
 ## 🛠️ Technical Skills & Tools
 
 ### 💻 Programming Languages
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,cpp" alt="Python and C++"/>
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 ### 🌐 Web Development
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,react" alt="HTML, CSS, JavaScript and React"/>
-</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+### 🤖 Artificial Intelligence & Machine Learning
+
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-Learning-0D1117?style=for-the-badge&logo=openai&logoColor=38BDF8)
+![Generative AI](https://img.shields.io/badge/Generative_AI-Exploring-0D1117?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-Exploring-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+
+### 🔐 Cybersecurity & Ethical Hacking
+
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Learning-0D1117?style=for-the-badge&logo=hackthebox&logoColor=38BDF8)
+![Ethical Hacking](https://img.shields.io/badge/Ethical_Hacking-Studying-0D1117?style=for-the-badge&logo=kalilinux&logoColor=white)
+![SOC Fundamentals](https://img.shields.io/badge/SOC_Fundamentals-Learning-0D1117?style=for-the-badge&logo=splunk&logoColor=65A637)
+
+### 🌐 Networking & Infrastructure
+
+![Cisco](https://img.shields.io/badge/Cisco-Networking-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+![CCNA](https://img.shields.io/badge/CCNA-Studies-0D1117?style=for-the-badge&logo=cisco&logoColor=049FD9)
+![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-Practice-0D1117?style=for-the-badge&logo=cisco&logoColor=049FD9)
+![Industrial Networking](https://img.shields.io/badge/Industrial_Networking-Learning-0D1117?style=for-the-badge)
+
+### 🐧 Operating Systems & Development Tools
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+### 📊 Security & Data Tools
+
+![Splunk](https://img.shields.io/badge/Splunk-Fundamentals-0D1117?style=for-the-badge&logo=splunk&logoColor=65A637)
+![Python Security](https://img.shields.io/badge/Python_for_Security-Learning-0D1117?style=for-the-badge&logo=python&logoColor=3776AB)
 
 ### 🗄️ Databases
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="MySQL and MongoDB"/>
-</p>
-
-### ⚙️ Operating Systems & Development Tools
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=linux,vscode,git,github" alt="Linux, VS Code, Git and GitHub"/>
-</p>
-
-### 🔐 Networking & Cybersecurity
-
-<p align="left">
-<img src="https://img.shields.io/badge/Cisco-CCNA-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Networking"/>
-<img src="https://img.shields.io/badge/Networking-Fundamentals-0D1117?style=for-the-badge&logo=cisco&logoColor=38BDF8" alt="Networking Fundamentals"/>
-<img src="https://img.shields.io/badge/Cybersecurity-Learning-0D1117?style=for-the-badge&logo=kalilinux&logoColor=38BDF8" alt="Cybersecurity Learning"/>
-</p>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ---
 
@@ -162,28 +177,42 @@ I'm continuously expanding my technical knowledge through Cisco Networking Acade
 
 ## 🚀 Featured Projects
 
-Some of the projects I've explored and built:
+### 🎓 Student Academic Performance Prediction
+Academic performance analysis and prediction project focused on exploring student performance data.
 
-| Project | Description |
-|---|---|
-| 🔮 [Student Academic Performance Prediction](https://github.com/mustafa-malik11) | Academic performance analysis and prediction. |
-| 🔐 [SecureVault Pro](https://github.com/mustafa-malik11) | Security-focused application project. |
-| 🎓 [SchoolManagement](https://github.com/mustafa-malik11) | School management system. |
-| 🌐 [SmartConnect](https://github.com/mustafa-malik11) | Smart device and projector connectivity concept. |
+🔗 **[View Repository](YOUR_REPOSITORY_LINK)**
 
-<p align="center">
-<a href="https://github.com/mustafa-malik11?tab=repositories">
-<img src="https://img.shields.io/badge/Explore-My%20Repositories-181717?style=for-the-badge&logo=github" alt="Explore GitHub Repositories"/>
-</a>
-</p>
+### 🔐 SecureVault Pro
+A security-focused application project.
+
+🔗 **[View Repository](YOUR_REPOSITORY_LINK)**
+
+### 🏫 SchoolManagement
+A school management system project.
+
+🔗 **[View Repository](YOUR_REPOSITORY_LINK)**
+
+### 🔗 SmartConnect
+A smart device and projector connectivity concept.
+
+🔗 **[View Repository](YOUR_REPOSITORY_LINK)**
+
 
 ---
+## 🧪 Projects in Development
 
-## 🚧 Projects in Development
+### 🛡️ SmartNIDS – Intelligent Network Security Platform
 
-| Project | Description |
-|---|---|
-| 🛡️ **SmartNIDS Network Security Platform** | An intelligent network security platform focused on network monitoring, device intelligence, and AI-assisted intrusion detection. |
+An intelligent network security platform focused on:
+
+- Network monitoring
+- Device intelligence
+- AI-assisted intrusion detection
+
+<badge color="info">In Development</badge>
+
+🔗 **[View Repository](YOUR_REPOSITORY_LINK)**
+
 
 ---
 
