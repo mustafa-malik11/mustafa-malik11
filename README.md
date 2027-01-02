@@ -31,31 +31,31 @@ My primary interests include exploring AI-powered cybersecurity, understanding n
 
 ### Programming Languages
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=python,cpp" alt="Python and C++" />
 </p>
 
 ### Web Development
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,react" alt="HTML, CSS, JavaScript and React" />
 </p>
 
 ### Databases
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="MySQL and MongoDB" />
 </p>
 
 ### Operating Systems & Development Tools
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=linux,vscode,git,github" alt="Linux, VS Code, Git and GitHub" />
 </p>
 
 ### Networking & Cybersecurity
 
-<p>
+<p align="left">
   <img src="https://img.shields.io/badge/Cisco-CCNA-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Networking" />
   <img src="https://img.shields.io/badge/Networking-Fundamentals-0D1117?style=for-the-badge&logo=cisco&logoColor=38BDF8" alt="Networking Fundamentals" />
   <img src="https://img.shields.io/badge/Cybersecurity-Learning-0D1117?style=for-the-badge&logo=kalilinux&logoColor=38BDF8" alt="Cybersecurity Learning" />
@@ -67,7 +67,7 @@ My primary interests include exploring AI-powered cybersecurity, understanding n
 
 **Almayas Private Limited, Sukkur**
 
-<text>📅 15 June – 29 July 2026 · 6 Weeks</text>
+<p>📅 15 June – 29 July 2026 · 6 Weeks</p>
 
 **Supervisor:** Engr. Adnan Ahmed, Senior Software Engineer
 
@@ -132,7 +132,6 @@ I'm continuously expanding my technical knowledge through Cisco Networking Acade
 - SOC & Splunk Fundamentals
 - Industrial Cybersecurity Learning
 
-
 ## 🚀 Featured Projects
 
 Some of the projects I've explored and built:
@@ -156,9 +155,9 @@ Some of the projects I've explored and built:
 |---|---|
 | 🛡️ **SmartNIDS Network Security Platform** | An intelligent network security platform focused on network monitoring, device intelligence, and AI-assisted intrusion detection. |
 
+---
 
-
-<h2 align="center">📊 GitHub Statistics</h2>
+## 📊 GitHub Statistics
 
 <p align="center">
   <img src="https://github-readme-stats-bice-mu-60.vercel.app/api?username=mustafa-malik11&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
@@ -172,6 +171,7 @@ Some of the projects I've explored and built:
   <img width="70%" src="https://streak-stats.demolab.com?user=mustafa-malik11&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
+---
 
 ## 🤝 Connect With Me
 
@@ -199,7 +199,5 @@ Some of the projects I've explored and built:
 </p>
 
 <p align="center">
-  <a href="https://komarev.com/ghpvc/?username=mustafa-malik11">
-    <img src="https://komarev.com/ghpvc/?username=mustafa-malik11&style=for-the-badge&color=38BDF8&label=PROFILE+VISITORS" alt="Profile Visitors Counter" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=mustafa-malik11&style=for-the-badge&color=38BDF8&label=PROFILE+VISITORS" alt="Profile Visitors Counter" />
 </p>
